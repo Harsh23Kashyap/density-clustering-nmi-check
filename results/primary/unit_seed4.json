@@ -1,0 +1,41 @@
+{
+ "seed": 4,
+ "split": "train",
+ "umap_s": 106.77582883834839,
+ "shipped_0.2": {
+  "n_points": 60000,
+  "min_cluster_size": 300,
+  "density_clusters": 19,
+  "density_coverage": 0.9923,
+  "density_ms": 572.001917,
+  "sc_clusters": 10,
+  "sc_zoom": 0,
+  "sc_radius": 80,
+  "sc_coverage": 1.0,
+  "sc_index_ms": 797.0572920000002,
+  "nmi_density": 0.6139381255858879,
+  "nmi_supercluster": 0.6316057087387773,
+  "delta_nmi": -0.01766758315288941,
+  "ari_between_methods_on_both_covered": 0.4390281390910513,
+  "nmi_density_covered": 0.6205322435410019,
+  "nmi_supercluster_covered": 0.6316057087387773
+ },
+ "paper_0.1": {
+  "n_points": 60000,
+  "min_cluster_size": 300,
+  "density_clusters": 19,
+  "density_coverage": 0.9994166666666666,
+  "density_ms": 731.430417,
+  "sc_clusters": 10,
+  "sc_zoom": 0,
+  "sc_radius": 80,
+  "sc_coverage": 1.0,
+  "sc_index_ms": 1079.030875,
+  "nmi_density": 0.6157834917838795,
+  "nmi_supercluster": 0.6316057087387773,
+  "delta_nmi": -0.015822216954897828,
+  "ari_between_methods_on_both_covered": 0.43772002666769705,
+  "nmi_density_covered": 0.6164377407833889,
+  "nmi_supercluster_covered": 0.6316057087387773
+ }
+}

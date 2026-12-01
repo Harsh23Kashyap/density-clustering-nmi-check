@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; }
+body { margin: 0; background: #f6f4ee; color: #1d2326; font: 1.0625rem/1.6 Georgia, serif; overflow-wrap: break-word; }
+main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.5rem; }
+h1 { font: 400 2rem/1.2 Optima, Candara, system-ui, sans-serif; }
+a { color: #246c78; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { body { background: #121819; color: #e6ebe8; } a { color: #7cc3cf; } }

@@ -1,0 +1,261 @@
+{
+ "rows": [
+  {
+   "seed": 100,
+   "shipped_0.2": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 19,
+    "density_coverage": 0.9967,
+    "density_ms": 376.904083,
+    "sc_clusters": 20,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9961,
+    "sc_index_ms": 81.68354099999999,
+    "nmi_density": 0.5967363783357709,
+    "nmi_supercluster": 0.5942070592070426,
+    "delta_nmi": 0.0025293191287282246,
+    "ari_between_methods_on_both_covered": 0.7729860963376781,
+    "nmi_density_covered": 0.599247752346674,
+    "nmi_supercluster_covered": 0.5965031312854183
+   },
+   "paper_0.1": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 19,
+    "density_coverage": 0.9985,
+    "density_ms": 384.36954099999997,
+    "sc_clusters": 20,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9961,
+    "sc_index_ms": 73.53399999999999,
+    "nmi_density": 0.5982088268598975,
+    "nmi_supercluster": 0.5942070592070426,
+    "delta_nmi": 0.004001767652854871,
+    "ari_between_methods_on_both_covered": 0.7723238028705829,
+    "nmi_density_covered": 0.5992187775153613,
+    "nmi_supercluster_covered": 0.5965031312854183
+   }
+  },
+  {
+   "seed": 101,
+   "shipped_0.2": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 17,
+    "density_coverage": 0.9974,
+    "density_ms": 364.918291,
+    "sc_clusters": 19,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9987,
+    "sc_index_ms": 83.936667,
+    "nmi_density": 0.6036111980791449,
+    "nmi_supercluster": 0.5960113694664604,
+    "delta_nmi": 0.007599828612684489,
+    "ari_between_methods_on_both_covered": 0.717432063227637,
+    "nmi_density_covered": 0.606042862094247,
+    "nmi_supercluster_covered": 0.5966968335868679
+   },
+   "paper_0.1": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 17,
+    "density_coverage": 0.9995,
+    "density_ms": 372.67175000000003,
+    "sc_clusters": 19,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9987,
+    "sc_index_ms": 86.02862500000003,
+    "nmi_density": 0.6056706632519381,
+    "nmi_supercluster": 0.5960113694664604,
+    "delta_nmi": 0.009659293785477696,
+    "ari_between_methods_on_both_covered": 0.7174462601578739,
+    "nmi_density_covered": 0.606074839810827,
+    "nmi_supercluster_covered": 0.5966968335868679
+   }
+  },
+  {
+   "seed": 102,
+   "shipped_0.2": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 18,
+    "density_coverage": 0.9959,
+    "density_ms": 334.291959,
+    "sc_clusters": 20,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9935,
+    "sc_index_ms": 83.66058299999997,
+    "nmi_density": 0.5980662269652098,
+    "nmi_supercluster": 0.5969297275589331,
+    "delta_nmi": 0.001136499406276692,
+    "ari_between_methods_on_both_covered": 0.7346019863454037,
+    "nmi_density_covered": 0.6011078965364385,
+    "nmi_supercluster_covered": 0.6014310345107262
+   },
+   "paper_0.1": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 18,
+    "density_coverage": 0.9988,
+    "density_ms": 438.43454099999997,
+    "sc_clusters": 20,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9935,
+    "sc_index_ms": 142.80587499999996,
+    "nmi_density": 0.6000750012570311,
+    "nmi_supercluster": 0.5969297275589331,
+    "delta_nmi": 0.003145273698097917,
+    "ari_between_methods_on_both_covered": 0.7329978467843793,
+    "nmi_density_covered": 0.6009271512340388,
+    "nmi_supercluster_covered": 0.6014310345107262
+   }
+  },
+  {
+   "seed": 103,
+   "shipped_0.2": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 18,
+    "density_coverage": 0.9965,
+    "density_ms": 372.863875,
+    "sc_clusters": 24,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9968,
+    "sc_index_ms": 74.585417,
+    "nmi_density": 0.5983075135963004,
+    "nmi_supercluster": 0.5886480909529154,
+    "delta_nmi": 0.00965942264338504,
+    "ari_between_methods_on_both_covered": 0.7190794330461933,
+    "nmi_density_covered": 0.6011779147221599,
+    "nmi_supercluster_covered": 0.5903624848276022
+   },
+   "paper_0.1": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 18,
+    "density_coverage": 0.999,
+    "density_ms": 431.309541,
+    "sc_clusters": 24,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9968,
+    "sc_index_ms": 81.45958300000001,
+    "nmi_density": 0.6000480232155193,
+    "nmi_supercluster": 0.5886480909529154,
+    "delta_nmi": 0.01139993226260394,
+    "ari_between_methods_on_both_covered": 0.7180160915212543,
+    "nmi_density_covered": 0.6008249918194454,
+    "nmi_supercluster_covered": 0.5903624848276022
+   }
+  },
+  {
+   "seed": 104,
+   "shipped_0.2": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 17,
+    "density_coverage": 0.9981,
+    "density_ms": 441.02987499999995,
+    "sc_clusters": 17,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9994,
+    "sc_index_ms": 79.583708,
+    "nmi_density": 0.6075623237995722,
+    "nmi_supercluster": 0.6057554273284739,
+    "delta_nmi": 0.0018068964710983293,
+    "ari_between_methods_on_both_covered": 0.728523704145893,
+    "nmi_density_covered": 0.6090364553427654,
+    "nmi_supercluster_covered": 0.6062452092287657
+   },
+   "paper_0.1": {
+    "n_points": 10000,
+    "min_cluster_size": 50,
+    "density_clusters": 17,
+    "density_coverage": 0.9994,
+    "density_ms": 416.16037500000004,
+    "sc_clusters": 17,
+    "sc_zoom": 0,
+    "sc_radius": 40,
+    "sc_coverage": 0.9994,
+    "sc_index_ms": 128.405083,
+    "nmi_density": 0.6087627240790604,
+    "nmi_supercluster": 0.6057554273284739,
+    "delta_nmi": 0.00300729675058653,
+    "ari_between_methods_on_both_covered": 0.7288503609214211,
+    "nmi_density_covered": 0.6092492769891965,
+    "nmi_supercluster_covered": 0.6062452092287657
+   }
+  }
+ ],
+ "summary": {
+  "delta_nmi": [
+   0.0025293191287282246,
+   0.007599828612684489,
+   0.001136499406276692,
+   0.00965942264338504,
+   0.0018068964710983293
+  ],
+  "mean": 0.004546393252434555,
+  "sd": 0.003829730529994591,
+  "coverage_0.2_vs_0.1": [
+   [
+    0.9967,
+    0.9985
+   ],
+   [
+    0.9974,
+    0.9995
+   ],
+   [
+    0.9959,
+    0.9988
+   ],
+   [
+    0.9965,
+    0.999
+   ],
+   [
+    0.9981,
+    0.9994
+   ]
+  ],
+  "sc_coverage": [
+   0.9961,
+   0.9987,
+   0.9935,
+   0.9968,
+   0.9994
+  ],
+  "clusters_density_vs_sc": [
+   [
+    19,
+    20
+   ],
+   [
+    17,
+    19
+   ],
+   [
+    18,
+    20
+   ],
+   [
+    18,
+    24
+   ],
+   [
+    17,
+    17
+   ]
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-026-bench"],
+  "colorSchemes": ["dark"],
+  "steps": [
+    {"name": "select seed 4", "actions": [{"click": "[data-seed='4']"}], "expect": [{"text": ["#result", "Seed 4, truncation 0.2: supercluster ahead by 0.018"]}]},
+    {"name": "switch to truncation 0.1", "actions": [{"click": "[data-trunc='0.1']"}], "expect": [{"text": ["#result", "Seed 4, truncation 0.1: supercluster ahead by 0.016"]}]},
+    {"name": "compare with seed 0", "actions": [{"select": ["#compare", "0"]}], "expect": [{"text": ["#compare-table", "Seed 0"]}]},
+    {"name": "open methods", "actions": [{"click": "details summary"}], "expect": [{"visible": "#methods p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

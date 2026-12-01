@@ -1,0 +1,18 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T14:14:42+0530",
+ "files": {
+  "PROTOCOL.md": "1b7f36ebdbb9202aa77acc8cecc02191c88a3a9510ae3f050030322a3f2fab30",
+  "environment/package-lock.json": "030d749c6c9aa78a419aa543d933581bd5500f611a41d34d9a95bd652973cee6",
+  "environment/package.json": "f50e7f23b00127e46b6636f535bef57a4014d9f245890e5bb8e74a6ea3c002ac",
+  "environment/pyproject.toml": "9185d93a9e7e927921e60e17f1e0c32f3d3825fecec0e44d7bb6338bda955a87",
+  "environment/uv.lock": "c1499c749419a96583199d995925dd150660bd9452c3396cd9002b13607abb89",
+  "scripts/run_primary.py": "04211c03998ed0b56ed36e14b9f3c479a8728c8243bdab015648a7013a8546b2",
+  "scripts/run_unit.py": "edd156bd040537d1cf9a4268bbc66723d4aad4308f05b3e5de8b78e19da90f41",
+  "src/analysis.py": "c6ce767d82426cfc889b37df88f3e758eeee8e5e65f955bad7f725136965ed9e",
+  "src/density_clusters.mjs": "2a0d4d1b5cf69e700a4defca7827cec9c84556e32dd401e4f27c97680defe6c5",
+  "src/pipeline.py": "bece00ce0eb1c3e13d876556adb9eb8a310d7e100ca173c8f3947486e334a307",
+  "src/supercluster_labels.mjs": "ba04c2a0c973af7c25b51f2a7f10a722303e7a6e396367be9f7730f5fe86cf5e",
+  "tests/test_study.py": "43385df9668cf3b03cef3ab428349b4a4a5b1f73d98c80006924f1f63aba0f90"
+ }
+}

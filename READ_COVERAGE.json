@@ -1,0 +1,34 @@
+{
+  "paper": {"title": "A Scalable Approach to Clustering Embedding Projections", "version": "arXiv 2504.07285v2", "url": "https://arxiv.org/abs/2504.07285", "pdf_sha256": "dc63df1f60b37b53045a956259297f13f19077a931db39746732682a7d1b2197"},
+  "depth": "express",
+  "sections_read": ["Abstract", "1 Introduction", "3 Algorithm", "4 Evaluation (Runtime, Quality, Utility)", "5 Discussion (Benefits, Limitations and Future Work)", "6 Conclusion"],
+  "sections_skimmed": ["2 Related Work", "Acknowledgments", "References"],
+  "pages_total": 5,
+  "pages_read": 4,
+  "pages_skimmed": 1,
+  "pages_skimmed_list": [5],
+  "figures_total": 6,
+  "figures_inspected": ["Figure 1 (teaser, page 1 image)", "Figure 3 (ours vs supercluster, page 4 image)", "Figure 4 (labeling, page 4 image)", "Table 1 (runtime, page 4 image and LaTeX)", "Algorithm 1 (pseudocode, LaTeX)"],
+  "figures_text_only": ["Figure 2 (algorithm illustration, caption read in LaTeX, image not rendered)"],
+  "code": {
+    "repo": "https://github.com/apple/embedding-atlas",
+    "commit": "0e54c758cda01308762b48c34b980b882f348111",
+    "license": "MIT",
+    "files_read": [
+      {"path": "packages/density-clustering/density_clustering_wasm/js/index.js", "lines": 50},
+      {"path": "packages/density-clustering/density_clustering/src/find_clusters.rs", "lines": 157}
+    ]
+  },
+  "excluded": [
+    {"path": "packages/viewer, packages/component, packages/backend, packages/umap", "reason": "not on the reproduced code path"},
+    {"path": "packages/density-clustering/density_clustering/src/find_clusters.rs lines 1-487", "reason": "initial-cluster and graph helpers; read only the options, union loop and truncation (lines 488-644)"},
+    {"path": "ImageNet-1k", "reason": "license terms; not used"}
+  ],
+  "open_questions": [
+    "Which public 2D projection replaces ACL Abstracts: the paper's WizMap projection was not found in xiaohk/embeddings.",
+    "The paper truncates at 0.1 of a cluster's max density; the JS wrapper passes density_lowerbound_scaler and density_upperbound_scaler of 0.2 and a tilted threshold plane. Which setting produced Table 1 and Figure 3?",
+    "The paper's union criterion is 'local maximum close to the boundary'; the code unions while that distance is under union_threshold (default 10, presumably pixels). The value used for the paper is not stated.",
+    "Figure 3 tunes bandwidth and supercluster zoom level to match cluster sizes; the values are not given.",
+    "The quality claim (similar quality) is shown in one figure with no metric."
+  ]
+}

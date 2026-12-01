@@ -1,0 +1,11 @@
+{
+ "density_median_ms_2500": 173.10187500000006,
+ "density_median_ms_10000": 159.62504200000012,
+ "density_ratio": 0.9221450778623863,
+ "ordering_a_holds": true,
+ "supercluster_load_median_ms_2500": 21.13604199999986,
+ "supercluster_load_median_ms_10000": 86.17237499999987,
+ "supercluster_ratio": 4.077034621713963,
+ "ordering_b_holds": true,
+ "absolute_density_within_14_to_440_ms": true
+}

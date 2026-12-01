@@ -1,0 +1,9 @@
+{
+  "name": "study-026-env",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "embedding-atlas": "0.26.0",
+    "supercluster": "8.0.1"
+  }
+}

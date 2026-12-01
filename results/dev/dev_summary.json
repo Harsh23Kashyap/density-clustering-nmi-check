@@ -1,0 +1,7 @@
+{
+ "n_units": 5,
+ "delta_nmi_mean": 0.18259135211686867,
+ "delta_nmi_sd": 0.2452364256866451,
+ "coverage_0.2_mean": 0.99692,
+ "coverage_0.1_mean": 0.9990400000000002
+}

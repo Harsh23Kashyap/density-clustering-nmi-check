@@ -1,0 +1,447 @@
+{
+ "validator": "validate/validate_primary.py",
+ "inputs": {
+  "results/primary/unit_seed0.json": "e4e0883e1af323fff915256a64dbf2f062f767cc362004735208fc643d978a3c",
+  "results/primary/unit_seed1.json": "96887cba6fc319de1c276ab21ad1c0f45ac406c3570446d21fed679eac3106d5",
+  "results/primary/unit_seed2.json": "4df1443f4d612068dad2163d38f6b1997b9b92289c6f888f019dbe40ba284a8c",
+  "results/primary/unit_seed3.json": "62af24462672b259d70b3cc41080dbae9e6c68ae8fc9428dae8a793da17bd8e0",
+  "results/primary/unit_seed4.json": "9b304c2a5aeb2b0117523af1ae51c89169296c8a54ba18b0b8b9c3e18dc9607c",
+  "results/primary-amendment-1/primary_result.json": "5c0da006d97ca2ae375d3d5b21df641486846c02731b23f6126d7c331d4f32ae",
+  "results/primary/progress.jsonl": "57fc0dbdcaf6411130c3bb72d76d2b4641abc2e01a6c3109a1a5a635c2c0d9c3",
+  "results/primary/receipts/seed0.json.gz": "a776088c045797fe5f5883e2cd7897aa67e00b77b677ac6954f1e11b9ec60bec",
+  "results/primary/receipts/seed1.json.gz": "a9ad438c954027f6c2ea80c77f032ea7ca6c19df06c6b44818e60623c97328a9",
+  "results/primary/receipts/seed2.json.gz": "99cbe4759b2528020c40a66a7d2231a396ab1877227658b4c4e373f912cb9943",
+  "results/primary/receipts/seed3.json.gz": "da6ebe205d00dcdae0b492715d8654c32993fd60e93ef87c307912d308c8c98f",
+  "results/primary/receipts/seed4.json.gz": "8efe234c81157644599251d06ae04f7faf01b1eacf564c6d9497272df9758b06"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "aggregate input hashes match unit files",
+   "ok": true,
+   "detail": "5 files"
+  },
+  {
+   "name": "unit seeds are 0 to 4 in order",
+   "ok": true,
+   "detail": "[0, 1, 2, 3, 4]"
+  },
+  {
+   "name": "all units on train split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seeds_planned and seeds_completed equal 0 to 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress has 5 rows with return code 0, seeds 0 to 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "5 receipts with return code 0 and not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt commands name matching seed and out file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 shipped_0.2: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 shipped_0.2: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 shipped_0.2: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 shipped_0.2: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 40 zoom 0 coverage 0.9981"
+  },
+  {
+   "name": "seed 0 paper_0.1: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 paper_0.1: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 paper_0.1: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 paper_0.1: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 40 zoom 0 coverage 0.9981"
+  },
+  {
+   "name": "seed 0: supercluster output identical across truncation settings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 shipped_0.2: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 shipped_0.2: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 shipped_0.2: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 shipped_0.2: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 40 zoom 0 coverage 0.9996"
+  },
+  {
+   "name": "seed 1 paper_0.1: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 paper_0.1: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 paper_0.1: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 paper_0.1: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 40 zoom 0 coverage 0.9996"
+  },
+  {
+   "name": "seed 1: supercluster output identical across truncation settings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 shipped_0.2: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 shipped_0.2: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 shipped_0.2: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 shipped_0.2: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 40 zoom 0 coverage 0.9979"
+  },
+  {
+   "name": "seed 2 paper_0.1: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 paper_0.1: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 paper_0.1: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 paper_0.1: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 40 zoom 0 coverage 0.9979"
+  },
+  {
+   "name": "seed 2: supercluster output identical across truncation settings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 shipped_0.2: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 shipped_0.2: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 shipped_0.2: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 shipped_0.2: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 40 zoom 0 coverage 0.9954"
+  },
+  {
+   "name": "seed 3 paper_0.1: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 paper_0.1: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 paper_0.1: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 paper_0.1: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 40 zoom 0 coverage 0.9954"
+  },
+  {
+   "name": "seed 3: supercluster output identical across truncation settings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4 shipped_0.2: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4 shipped_0.2: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4 shipped_0.2: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4 shipped_0.2: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 80 zoom 0 coverage 1.0000"
+  },
+  {
+   "name": "seed 4 paper_0.1: delta equals nmi_density minus nmi_supercluster",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4 paper_0.1: n_points 60000 and size floor 300 (0.5%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4 paper_0.1: NMI, ARI and coverage in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4 paper_0.1: supercluster pair in grid and coverage >= 0.95",
+   "ok": true,
+   "detail": "radius 80 zoom 0 coverage 1.0000"
+  },
+  {
+   "name": "seed 4: supercluster output identical across truncation settings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "aggregate per_unit rows match unit files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: recomputed n, mean, SD, CI, half-width, floor and verdict match",
+   "ok": true,
+   "detail": "mean 0.0153 CI [-0.0078, 0.0385] tie"
+  },
+  {
+   "name": "secondary truncation 0.1: recomputed n, mean, SD, CI, half-width, floor and verdict match",
+   "ok": true,
+   "detail": "mean 0.0169 CI [-0.0062, 0.0400] tie"
+  },
+  {
+   "name": "mechanism: units and rises recomputed",
+   "ok": true,
+   "detail": "5 of 5"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two unit files",
+   "rejected": true,
+   "failed_checks": [
+    "unit seeds are 0 to 4 in order",
+    "aggregate per_unit rows match unit files"
+   ]
+  },
+  {
+   "name": "swap two per-unit deltas in the aggregate",
+   "rejected": true,
+   "failed_checks": [
+    "aggregate per_unit rows match unit files"
+   ]
+  },
+  {
+   "name": "change one NMI score",
+   "rejected": true,
+   "failed_checks": [
+    "seed 2 shipped_0.2: delta equals nmi_density minus nmi_supercluster"
+   ]
+  },
+  {
+   "name": "change one NMI and its delta together",
+   "rejected": true,
+   "failed_checks": [
+    "aggregate per_unit rows match unit files",
+    "primary: recomputed n, mean, SD, CI, half-width, floor and verdict match"
+   ]
+  },
+  {
+   "name": "change the reported mean",
+   "rejected": true,
+   "failed_checks": [
+    "primary: recomputed n, mean, SD, CI, half-width, floor and verdict match"
+   ]
+  },
+  {
+   "name": "drop one unit",
+   "rejected": true,
+   "failed_checks": [
+    "unit seeds are 0 to 4 in order",
+    "aggregate per_unit rows match unit files",
+    "primary: recomputed n, mean, SD, CI, half-width, floor and verdict match"
+   ]
+  },
+  {
+   "name": "replace a seed",
+   "rejected": true,
+   "failed_checks": [
+    "unit seeds are 0 to 4 in order",
+    "aggregate per_unit rows match unit files"
+   ]
+  },
+  {
+   "name": "change a split",
+   "rejected": true,
+   "failed_checks": [
+    "all units on train split"
+   ]
+  },
+  {
+   "name": "change an input hash",
+   "rejected": true,
+   "failed_checks": [
+    "aggregate input hashes match unit files"
+   ]
+  },
+  {
+   "name": "flip the verdict label",
+   "rejected": true,
+   "failed_checks": [
+    "primary: recomputed n, mean, SD, CI, half-width, floor and verdict match"
+   ]
+  },
+  {
+   "name": "flip coverage order on one unit",
+   "rejected": true,
+   "failed_checks": [
+    "aggregate per_unit rows match unit files",
+    "mechanism: units and rises recomputed"
+   ]
+  },
+  {
+   "name": "flip the precision floor flag",
+   "rejected": true,
+   "failed_checks": [
+    "primary: recomputed n, mean, SD, CI, half-width, floor and verdict match"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.01533254215584623,
+  "primary": {
+   "n": 5,
+   "mean": 0.01533254215584623,
+   "sd": 0.01866246028999781,
+   "ci95": [
+    -0.00783996290415143,
+    0.038505047215843885
+   ],
+   "half_width": 0.02317250505999766,
+   "precision_floor_met": true,
+   "margin": 0.05,
+   "verdict": "tie"
+  },
+  "secondary_truncation_0.1": {
+   "n": 5,
+   "mean": 0.016893611811679275,
+   "sd": 0.01857799757677544,
+   "ci95": [
+    -0.006174018938119558,
+    0.03996124256147811
+   ],
+   "half_width": 0.023067630749798833,
+   "precision_floor_met": true,
+   "margin": 0.05,
+   "verdict": "tie"
+  },
+  "per_unit_delta_0.2": [
+   0.023754725753884598,
+   0.021462327779028567,
+   0.020988234987015963,
+   0.02812500541219143,
+   -0.01766758315288941
+  ],
+  "mechanism_units_where_coverage_rises": 5,
+  "units": 5,
+  "density_clusters_K": [
+   20,
+   22,
+   22,
+   19,
+   19
+  ],
+  "supercluster_clusters": [
+   27,
+   27,
+   29,
+   26,
+   10
+  ],
+  "checks_passed": 56,
+  "checks_total": 56
+ },
+ "not_checked": "NMI itself is not recomputed from per-point labels: the sealed runner does not save per-point cluster labels, so the validator recomputes everything downstream of the per-unit NMI values."
+}

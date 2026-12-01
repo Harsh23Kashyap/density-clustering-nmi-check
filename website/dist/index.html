@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Density-map clustering against supercluster, measured on Fashion-MNIST</title>
+  <meta name="description" content="An independent measurement of the similar-quality claim in A Scalable Approach to Clustering Embedding Projections, on 5 UMAP projections of Fashion-MNIST.">
+  <script type="module" crossorigin src="/density-clustering-nmi-check/assets/main-CkhJJEUE.js"></script>
+  <link rel="stylesheet" crossorigin href="/density-clustering-nmi-check/assets/main-Ds9w_-BT.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="sheet-label">Independent study sheet, arXiv 2504.07285v2</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The file data.json did not arrive or was not readable. Check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="first" aria-labelledby="q">
+        <div class="first-text">
+          <h1 id="q">Does density-map clustering find clusters as good as supercluster on an embedding projection?</h1>
+          <h2 class="small-h">What the paper showed</h2>
+          <p>The paper clusters a 2D projection by drawing a density map on a grid and cutting it along its contours. It says the result has similar quality to supercluster, a point-merging method used for map labels, and shows this with one figure and no quality metric.</p>
+          <h2 class="small-h">Our measurement: Fashion-MNIST train split, truncation 0.2</h2>
+          <p class="finding" id="finding"></p>
+          <h2 class="small-h">Control on the same 5 projections: supercluster 8.0.1</h2>
+          <p id="control"></p>
+          <p class="saved">Saved example: <span id="saved"></span> <a href="#bench">Open the projection bench</a></p>
+        </div>
+        <figure class="corridor">
+          <div class="scroll-region" role="region" aria-label="Equivalence corridor chart" tabindex="0">
+            <svg id="chart" viewBox="0 0 520 250" role="img" aria-labelledby="chart-title chart-desc">
+              <title id="chart-title">Per-seed NMI difference inside the equivalence margin</title>
+              <desc id="chart-desc">Five seed dots per truncation row with the 95 percent interval bar, drawn against the 0.05 margin band.</desc>
+            </svg>
+          </div>
+          <figcaption id="chart-caption"></figcaption>
+        </figure>
+      </section>
+
+      <div class="halves">
+        <section aria-labelledby="paper-h">
+          <h2 id="paper-h">The paper</h2>
+          <h3>What it set out to do</h3>
+          <p>Show that clusters for an embedding viewer can be found fast from the projection alone, so that labels can sit on dense regions of millions of points.</p>
+          <h3>Its method in plain terms</h3>
+          <p>Bin the 2D points onto a grid, smooth the counts into a density map, follow the map downhill from each cell to its peak, and keep regions above a size floor. A truncation setting decides how far from a peak a cell can be and still join its cluster.</p>
+          <h3>What we reproduced and how close we came</h3>
+          <p id="repro"></p>
+        </section>
+        <section aria-labelledby="ours-h">
+          <h2 id="ours-h">Our study</h2>
+          <h3>The extension: a number for "similar quality"</h3>
+          <p>For each projection we scored both methods against the 10 Fashion-MNIST class labels with NMI and took the difference, density minus supercluster. A tie means the whole 95% interval of the mean difference sits inside the 0.05 margin. The margin and the seeds were frozen before any projection was made.</p>
+          <h3>Result on the train split at truncation 0.2, the shipped default</h3>
+          <p id="r-primary"></p>
+          <p id="r-units"></p>
+          <h3>Result on the train split at truncation 0.1, the value in the paper text</h3>
+          <p id="r-secondary"></p>
+          <h3>Checks on these 5 units</h3>
+          <p id="r-checks"></p>
+          <h3>Where supercluster matching was loose</h3>
+          <p id="r-loose"></p>
+        </section>
+      </div>
+
+      <section id="bench" class="bench" aria-labelledby="bench-h">
+        <h2 id="bench-h">Projection bench: one seed at a time</h2>
+        <p class="lede">Pick a UMAP projection of the train split, read its numbers, set it beside another seed and export what you looked at. The export carries the data hash and claim ids, and tools/check_export.py checks it.</p>
+        <div class="bench-grid">
+          <div class="rail">
+            <h3 id="seed-h">Seed</h3>
+            <div class="seed-list" role="group" aria-labelledby="seed-h" id="seeds"></div>
+            <h3 id="trunc-h">Truncation</h3>
+            <div class="switch" role="group" aria-labelledby="trunc-h">
+              <button type="button" data-trunc="0.2" aria-pressed="true">0.2 shipped</button>
+              <button type="button" data-trunc="0.1" aria-pressed="false">0.1 paper text</button>
+            </div>
+            <h3 id="walk-h">Walk through</h3>
+            <div class="walk" role="group" aria-labelledby="walk-h">
+              <button type="button" id="play">Play the 5 seeds</button>
+              <button type="button" id="pause">Pause</button>
+              <p id="playstate" aria-live="polite">paused</p>
+            </div>
+          </div>
+          <div class="sheet">
+            <h3 id="result" aria-live="polite"></h3>
+            <dl class="pair-list" id="evidence"></dl>
+            <div class="compare">
+              <label for="compare">Compare with</label>
+              <select id="compare"></select>
+            </div>
+            <div class="scroll-region" role="region" aria-label="Seed comparison table" tabindex="0">
+              <table id="compare-table"></table>
+            </div>
+            <button type="button" id="export" class="primary">Export this comparison</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="notes" aria-labelledby="notes-h">
+        <h2 id="notes-h">Methods, evidence and sources</h2>
+        <details>
+          <summary>Methods and limits</summary>
+          <div id="methods"></div>
+        </details>
+        <details>
+          <summary>Evidence behind every number</summary>
+          <ul id="claims-list" class="claims"></ul>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: "A Scalable Approach to Clustering Embedding Projections", arXiv 2504.07285v2.</li>
+            <li>Code under test: embedding-atlas 0.26.0 from npm, MIT license.</li>
+            <li>Control: supercluster 8.0.1 from npm, ISC license.</li>
+            <li>Data: Fashion-MNIST, MIT license.</li>
+            <li>Design audit list: unslop by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "A Scalable Approach to Clustering Embedding Projections"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/density-clustering-nmi-check">Source and supplied research evidence</a></p></body>
+</html>
