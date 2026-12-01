@@ -15,4 +15,3 @@ All accessed 2026-12-01.
 | WizMap repo and HF data | https://github.com/poloclub/wizmap ; https://huggingface.co/datasets/xiaohk/embeddings | main | MIT (LICENSE read; HF card license: mit) | Search for a public ACL Abstracts projection (not found) |
 | HCII profile | https://hcii.cmu.edu/people/dominik-moritz | fetched 2026-12-01 | n/a | Title, department, email |
 | Personal site | https://www.domoritz.de/ ; https://www.domoritz.de/phd-application/ | fetched 2026-12-01 | n/a | Roles, email, contact instructions |
-| Pre-screen | tracker/eligibility/dominik-moritz-cmu.json | checked 2026-11-30 | internal | Starting list, re-verified |
